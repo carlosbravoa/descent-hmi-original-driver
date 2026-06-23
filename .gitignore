@@ -1,0 +1,16 @@
+# Build artifacts
+hmisandbox
+hogtool
+*.o
+*.exe
+.unicorn_libpath
+
+# Your own non-redistributable files + auto-fetched deps (never committed)
+private/
+third_party/
+
+# Dev scaffolding dirs that held game data / driver binaries (never committed)
+test*/
+testd/
+dbox*/
+pipe/
